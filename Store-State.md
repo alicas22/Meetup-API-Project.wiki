@@ -6,8 +6,7 @@ store = {
     allGroups: {
       [groupId]: {
         groupData,
-      },
-      
+      },      
     },
     singleGroup: {
       groupData,
