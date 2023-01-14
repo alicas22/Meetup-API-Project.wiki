@@ -1,4 +1,4 @@
-Tentative Store State:
+Tentative Store State:{
 
 store = {
   session: {},
@@ -7,7 +7,6 @@ store = {
       [groupId]: {
         groupData,
       },      
-
     },
     singleGroup: {
       groupData,
@@ -47,3 +46,4 @@ store = {
     },
   },
 };
+}
