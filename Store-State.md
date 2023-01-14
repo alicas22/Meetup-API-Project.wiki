@@ -1,5 +1,5 @@
-Tentative Store State:{
-
+Tentative Store State:
+{
 store = {
   session: {},
   groups: {
