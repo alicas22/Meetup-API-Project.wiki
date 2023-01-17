@@ -1,5 +1,5 @@
 Tentative Store State:
-```
+```js
 store = {
   session: {},
   groups: {
